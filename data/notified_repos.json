@@ -1,16 +1,4 @@
 {
-  "debpalash/VoiceStudio": {
-    "first_notified": "2026-09-07",
-    "last_notified": "2026-10-31",
-    "count": 10,
-    "score": 61.8
-  },
-  "Nasiko-Labs/nasiko": {
-    "first_notified": "2026-09-26",
-    "last_notified": "2026-10-31",
-    "count": 3,
-    "score": 60.4
-  },
   "ifixai-ai/iFixAi": {
     "first_notified": "2026-10-06",
     "last_notified": "2026-11-02",
@@ -28,12 +16,6 @@
     "last_notified": "2026-11-17",
     "count": 6,
     "score": 61.3
-  },
-  "xerj-org/xerj": {
-    "first_notified": "2026-10-13",
-    "last_notified": "2026-10-31",
-    "count": 6,
-    "score": 63.2
   },
   "hmjz100/LinkSwift": {
     "first_notified": "2026-10-22",
@@ -100,12 +82,6 @@
     "last_notified": "2026-11-09",
     "count": 2,
     "score": 67.3
-  },
-  "AgriciDaniel/claude-seo": {
-    "first_notified": "2026-10-31",
-    "last_notified": "2026-10-31",
-    "count": 1,
-    "score": 60.7
   },
   "YuJunZhiXue/dsh-purge": {
     "first_notified": "2026-11-01",
@@ -361,9 +337,9 @@
   },
   "tradermonty/claude-trading-skills": {
     "first_notified": "2026-11-19",
-    "last_notified": "2026-11-27",
-    "count": 3,
-    "score": 54.4
+    "last_notified": "2026-12-01",
+    "count": 4,
+    "score": 53.2
   },
   "ModernRelay/omnigraph": {
     "first_notified": "2026-11-19",
@@ -415,9 +391,9 @@
   },
   "alibaba/open-code-review": {
     "first_notified": "2026-11-22",
-    "last_notified": "2026-11-27",
-    "count": 2,
-    "score": 50.6
+    "last_notified": "2026-12-01",
+    "count": 3,
+    "score": 49.4
   },
   "elementalsouls/Claude-BugHunter": {
     "first_notified": "2026-11-22",
@@ -427,15 +403,15 @@
   },
   "ardia-browser/ardia": {
     "first_notified": "2026-11-23",
-    "last_notified": "2026-11-27",
-    "count": 2,
-    "score": 49.1
+    "last_notified": "2026-12-01",
+    "count": 3,
+    "score": 49.6
   },
   "anthropics/skills": {
     "first_notified": "2026-11-23",
-    "last_notified": "2026-11-27",
-    "count": 2,
-    "score": 51.2
+    "last_notified": "2026-12-01",
+    "count": 3,
+    "score": 51.3
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_notified": "2026-11-23",
@@ -445,9 +421,9 @@
   },
   "misakano7545/workbuddy2api-panel": {
     "first_notified": "2026-11-24",
-    "last_notified": "2026-11-24",
-    "count": 1,
-    "score": 54.0
+    "last_notified": "2026-12-01",
+    "count": 2,
+    "score": 52.3
   },
   "ViceVerse-cz/Serein": {
     "first_notified": "2026-11-25",
