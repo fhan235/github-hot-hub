@@ -53,12 +53,6 @@
     "count": 5,
     "score": 64.8
   },
-  "makecindy/cindy": {
-    "first_notified": "2026-10-30",
-    "last_notified": "2026-11-03",
-    "count": 2,
-    "score": 67.1
-  },
   "milind-soni/OpenMausBot": {
     "first_notified": "2026-10-30",
     "last_notified": "2026-12-03",
@@ -100,12 +94,6 @@
     "last_notified": "2026-11-28",
     "count": 6,
     "score": 49.2
-  },
-  "warmbly/warmbly": {
-    "first_notified": "2026-11-03",
-    "last_notified": "2026-11-03",
-    "count": 1,
-    "score": 61.5
   },
   "HunYiSage/dsh-purge": {
     "first_notified": "2026-11-04",
@@ -367,9 +355,9 @@
   },
   "elementalsouls/Claude-BugHunter": {
     "first_notified": "2026-11-22",
-    "last_notified": "2026-11-30",
-    "count": 3,
-    "score": 48.0
+    "last_notified": "2026-12-04",
+    "count": 4,
+    "score": 69.7
   },
   "ardia-browser/ardia": {
     "first_notified": "2026-11-23",
@@ -403,9 +391,9 @@
   },
   "n8n-io/nod": {
     "first_notified": "2026-11-26",
-    "last_notified": "2026-11-30",
-    "count": 2,
-    "score": 67.9
+    "last_notified": "2026-12-04",
+    "count": 3,
+    "score": 69.2
   },
   "obsidianmd/obsidian-skills": {
     "first_notified": "2026-11-27",
@@ -460,5 +448,23 @@
     "last_notified": "2026-12-03",
     "count": 1,
     "score": 47.0
+  },
+  "anthropics/formal-math": {
+    "first_notified": "2026-12-04",
+    "last_notified": "2026-12-04",
+    "count": 1,
+    "score": 69.1
+  },
+  "elviscjn-cjn/antigravity-context-viewer": {
+    "first_notified": "2026-12-04",
+    "last_notified": "2026-12-04",
+    "count": 1,
+    "score": 69.0
+  },
+  "tailscale/tailcat": {
+    "first_notified": "2026-12-04",
+    "last_notified": "2026-12-04",
+    "count": 1,
+    "score": 63.3
   }
 }
