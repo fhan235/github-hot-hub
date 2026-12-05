@@ -95,18 +95,6 @@
     "count": 6,
     "score": 49.2
   },
-  "HunYiSage/dsh-purge": {
-    "first_notified": "2026-11-04",
-    "last_notified": "2026-11-04",
-    "count": 1,
-    "score": 77.2
-  },
-  "beenuar/AiSOC": {
-    "first_notified": "2026-11-04",
-    "last_notified": "2026-11-04",
-    "count": 1,
-    "score": 69.2
-  },
   "kajisho5/ffmpeg-skill": {
     "first_notified": "2026-11-04",
     "last_notified": "2026-12-02",
@@ -466,5 +454,35 @@
     "last_notified": "2026-12-04",
     "count": 1,
     "score": 63.3
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+    "first_notified": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 62.4
+  },
+  "zhouxiaoka/autoclip": {
+    "first_notified": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 62.3
+  },
+  "google-labs-code/stitch-skills": {
+    "first_notified": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 58.7
+  },
+  "zzet/gortex": {
+    "first_notified": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 55.3
+  },
+  "cathrynlavery/diagram-design": {
+    "first_notified": "2026-12-05",
+    "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 55.0
   }
 }
