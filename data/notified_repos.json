@@ -35,12 +35,6 @@
     "count": 3,
     "score": 51.8
   },
-  "JetBrains/thinkrail": {
-    "first_notified": "2026-10-27",
-    "last_notified": "2026-11-05",
-    "count": 3,
-    "score": 69.6
-  },
   "cloudflare/security-audit-skill": {
     "first_notified": "2026-10-28",
     "last_notified": "2026-11-15",
@@ -325,9 +319,9 @@
   },
   "mjmirza/app-store-compliance": {
     "first_notified": "2026-11-21",
-    "last_notified": "2026-11-29",
-    "count": 3,
-    "score": 49.9
+    "last_notified": "2026-12-06",
+    "count": 4,
+    "score": 70.5
   },
   "ag-ui-protocol/ag-ui": {
     "first_notified": "2026-11-21",
@@ -421,9 +415,9 @@
   },
   "coreyhaines31/marketingskills": {
     "first_notified": "2026-12-02",
-    "last_notified": "2026-12-02",
-    "count": 1,
-    "score": 47.5
+    "last_notified": "2026-12-06",
+    "count": 2,
+    "score": 57.5
   },
   "Anil-matcha/Open-Generative-AI": {
     "first_notified": "2026-12-03",
@@ -482,6 +476,24 @@
   "cathrynlavery/diagram-design": {
     "first_notified": "2026-12-05",
     "last_notified": "2026-12-05",
+    "count": 1,
+    "score": 55.0
+  },
+  "Tracer-Cloud/opensre": {
+    "first_notified": "2026-12-06",
+    "last_notified": "2026-12-06",
+    "count": 1,
+    "score": 62.3
+  },
+  "WhiteTowerAI/ohmygame": {
+    "first_notified": "2026-12-06",
+    "last_notified": "2026-12-06",
+    "count": 1,
+    "score": 61.5
+  },
+  "yuaotian/antigravity-proxy": {
+    "first_notified": "2026-12-06",
+    "last_notified": "2026-12-06",
     "count": 1,
     "score": 55.0
   }
