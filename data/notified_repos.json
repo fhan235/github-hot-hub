@@ -1,21 +1,9 @@
 {
-  "morluto/rea": {
-    "first_notified": "2026-10-07",
-    "last_notified": "2026-11-08",
-    "count": 6,
-    "score": 60.5
-  },
   "ranxianglei/billion-context": {
     "first_notified": "2026-10-07",
     "last_notified": "2026-11-17",
     "count": 6,
     "score": 61.3
-  },
-  "Renhuai123/ziwei-doushu": {
-    "first_notified": "2026-10-23",
-    "last_notified": "2026-11-08",
-    "count": 4,
-    "score": 66.6
   },
   "liguobao/ds-harness-remote": {
     "first_notified": "2026-10-24",
@@ -124,12 +112,6 @@
     "last_notified": "2026-11-18",
     "count": 2,
     "score": 62.0
-  },
-  "D4Vinci/Scrapling": {
-    "first_notified": "2026-11-08",
-    "last_notified": "2026-11-08",
-    "count": 1,
-    "score": 58.8
   },
   "pbakaus/impeccable": {
     "first_notified": "2026-11-08",
@@ -439,9 +421,9 @@
   },
   "zhouxiaoka/autoclip": {
     "first_notified": "2026-12-05",
-    "last_notified": "2026-12-05",
-    "count": 1,
-    "score": 62.3
+    "last_notified": "2026-12-09",
+    "count": 2,
+    "score": 57.4
   },
   "google-labs-code/stitch-skills": {
     "first_notified": "2026-12-05",
@@ -526,5 +508,29 @@
     "last_notified": "2026-12-08",
     "count": 1,
     "score": 56.0
+  },
+  "dmtrKovalenko/fframes": {
+    "first_notified": "2026-12-09",
+    "last_notified": "2026-12-09",
+    "count": 1,
+    "score": 74.3
+  },
+  "BaaRai/ARTEX": {
+    "first_notified": "2026-12-09",
+    "last_notified": "2026-12-09",
+    "count": 1,
+    "score": 70.7
+  },
+  "croffasia/itsaplan": {
+    "first_notified": "2026-12-09",
+    "last_notified": "2026-12-09",
+    "count": 1,
+    "score": 57.0
+  },
+  "affaan-m/ECC": {
+    "first_notified": "2026-12-09",
+    "last_notified": "2026-12-09",
+    "count": 1,
+    "score": 55.9
   }
 }
