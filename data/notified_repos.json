@@ -35,12 +35,6 @@
     "count": 8,
     "score": 52.4
   },
-  "Nutlope/hallmark": {
-    "first_notified": "2026-11-01",
-    "last_notified": "2026-11-10",
-    "count": 3,
-    "score": 58.6
-  },
   "anomalyco/hex": {
     "first_notified": "2026-11-02",
     "last_notified": "2026-11-11",
@@ -112,18 +106,6 @@
     "last_notified": "2026-11-12",
     "count": 2,
     "score": 55.6
-  },
-  "CNCKitchen/ScanRuler": {
-    "first_notified": "2026-11-10",
-    "last_notified": "2026-11-10",
-    "count": 1,
-    "score": 61.4
-  },
-  "max-sixty/worktrunk": {
-    "first_notified": "2026-11-10",
-    "last_notified": "2026-11-10",
-    "count": 1,
-    "score": 58.5
   },
   "openai/codex": {
     "first_notified": "2026-11-11",
@@ -457,15 +439,15 @@
   },
   "grapedjuice/ytm-rs": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-07",
-    "count": 1,
-    "score": 74.0
+    "last_notified": "2026-12-11",
+    "count": 2,
+    "score": 64.2
   },
   "RinDig/icm-architect": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-07",
-    "count": 1,
-    "score": 73.8
+    "last_notified": "2026-12-11",
+    "count": 2,
+    "score": 82.2
   },
   "kunkundi/crossdesk": {
     "first_notified": "2026-12-07",
@@ -556,5 +538,23 @@
     "last_notified": "2026-12-10",
     "count": 1,
     "score": 64.1
+  },
+  "twobirdsfly/Hentai-Park": {
+    "first_notified": "2026-12-11",
+    "last_notified": "2026-12-11",
+    "count": 1,
+    "score": 81.0
+  },
+  "flectar/mail": {
+    "first_notified": "2026-12-11",
+    "last_notified": "2026-12-11",
+    "count": 1,
+    "score": 75.8
+  },
+  "microsoft/agent-framework": {
+    "first_notified": "2026-12-11",
+    "last_notified": "2026-12-11",
+    "count": 1,
+    "score": 66.6
   }
 }
