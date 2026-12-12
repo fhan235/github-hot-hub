@@ -35,12 +35,6 @@
     "count": 8,
     "score": 52.4
   },
-  "anomalyco/hex": {
-    "first_notified": "2026-11-02",
-    "last_notified": "2026-11-11",
-    "count": 3,
-    "score": 62.1
-  },
   "vercel-labs/agent-desktop": {
     "first_notified": "2026-11-03",
     "last_notified": "2026-11-17",
@@ -83,18 +77,6 @@
     "count": 2,
     "score": 61.9
   },
-  "scenario-labs/skills": {
-    "first_notified": "2026-11-07",
-    "last_notified": "2026-11-11",
-    "count": 2,
-    "score": 71.0
-  },
-  "Donchitos/Claude-Code-Game-Studios": {
-    "first_notified": "2026-11-07",
-    "last_notified": "2026-11-11",
-    "count": 2,
-    "score": 55.6
-  },
   "crmne/zapfast": {
     "first_notified": "2026-11-08",
     "last_notified": "2026-11-18",
@@ -106,12 +88,6 @@
     "last_notified": "2026-11-12",
     "count": 2,
     "score": 55.6
-  },
-  "openai/codex": {
-    "first_notified": "2026-11-11",
-    "last_notified": "2026-11-11",
-    "count": 1,
-    "score": 58.4
   },
   "meta/astryx": {
     "first_notified": "2026-11-11",
@@ -457,9 +433,9 @@
   },
   "stablyai/orca": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-07",
-    "count": 1,
-    "score": 59.7
+    "last_notified": "2026-12-12",
+    "count": 2,
+    "score": 60.5
   },
   "LootJunkieAzza/NVForever": {
     "first_notified": "2026-12-07",
@@ -556,5 +532,29 @@
     "last_notified": "2026-12-11",
     "count": 1,
     "score": 66.6
+  },
+  "BitterSecurity/Decepticon": {
+    "first_notified": "2026-12-12",
+    "last_notified": "2026-12-12",
+    "count": 1,
+    "score": 67.6
+  },
+  "ArnasDon/wacrm": {
+    "first_notified": "2026-12-12",
+    "last_notified": "2026-12-12",
+    "count": 1,
+    "score": 63.7
+  },
+  "GeorgeXie2333/usque-app": {
+    "first_notified": "2026-12-12",
+    "last_notified": "2026-12-12",
+    "count": 1,
+    "score": 61.1
+  },
+  "Ray-lea/Argus": {
+    "first_notified": "2026-12-12",
+    "last_notified": "2026-12-12",
+    "count": 1,
+    "score": 60.1
   }
 }
