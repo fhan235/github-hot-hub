@@ -59,12 +59,6 @@
     "count": 5,
     "score": 59.8
   },
-  "NVIDIA/auto-ontology": {
-    "first_notified": "2026-11-05",
-    "last_notified": "2026-11-13",
-    "count": 3,
-    "score": 76.4
-  },
   "pingdotgg/t3code": {
     "first_notified": "2026-11-05",
     "last_notified": "2026-11-17",
@@ -82,12 +76,6 @@
     "last_notified": "2026-11-30",
     "count": 6,
     "score": 50.2
-  },
-  "dsx-ai-factory/nvke": {
-    "first_notified": "2026-11-13",
-    "last_notified": "2026-11-13",
-    "count": 1,
-    "score": 73.8
   },
   "google/elephant-goldfish-model": {
     "first_notified": "2026-11-14",
@@ -469,15 +457,15 @@
   },
   "jesdga95/basalt": {
     "first_notified": "2026-12-10",
-    "last_notified": "2026-12-10",
-    "count": 1,
-    "score": 70.5
+    "last_notified": "2026-12-14",
+    "count": 2,
+    "score": 75.0
   },
   "Niko1221/Strata": {
     "first_notified": "2026-12-10",
-    "last_notified": "2026-12-10",
-    "count": 1,
-    "score": 70.1
+    "last_notified": "2026-12-14",
+    "count": 2,
+    "score": 62.5
   },
   "thesysdev/openui": {
     "first_notified": "2026-12-10",
@@ -556,5 +544,23 @@
     "last_notified": "2026-12-13",
     "count": 1,
     "score": 52.9
+  },
+  "magnitudedev/magnitude": {
+    "first_notified": "2026-12-14",
+    "last_notified": "2026-12-14",
+    "count": 1,
+    "score": 77.4
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "first_notified": "2026-12-14",
+    "last_notified": "2026-12-14",
+    "count": 1,
+    "score": 69.5
+  },
+  "langbot-app/LangBot": {
+    "first_notified": "2026-12-14",
+    "last_notified": "2026-12-14",
+    "count": 1,
+    "score": 62.1
   }
 }
