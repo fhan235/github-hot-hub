@@ -23,12 +23,6 @@
     "count": 5,
     "score": 59.0
   },
-  "nightly-labs/openbot": {
-    "first_notified": "2026-10-28",
-    "last_notified": "2026-11-14",
-    "count": 5,
-    "score": 64.8
-  },
   "milind-soni/OpenMausBot": {
     "first_notified": "2026-10-30",
     "last_notified": "2026-12-03",
@@ -77,23 +71,11 @@
     "count": 6,
     "score": 50.2
   },
-  "google/elephant-goldfish-model": {
-    "first_notified": "2026-11-14",
-    "last_notified": "2026-11-14",
-    "count": 1,
-    "score": 74.4
-  },
   "GoogleChrome/modern-web-guidance-src": {
     "first_notified": "2026-11-14",
     "last_notified": "2026-11-30",
     "count": 5,
     "score": 54.3
-  },
-  "Jakeschincariol/instagram-agent-skill": {
-    "first_notified": "2026-11-14",
-    "last_notified": "2026-11-14",
-    "count": 1,
-    "score": 63.5
   },
   "homeassistant-ai/ha-mcp": {
     "first_notified": "2026-11-15",
@@ -391,9 +373,9 @@
   },
   "RinDig/icm-architect": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-11",
-    "count": 2,
-    "score": 82.2
+    "last_notified": "2026-12-15",
+    "count": 3,
+    "score": 68.6
   },
   "kunkundi/crossdesk": {
     "first_notified": "2026-12-07",
@@ -493,9 +475,9 @@
   },
   "flectar/mail": {
     "first_notified": "2026-12-11",
-    "last_notified": "2026-12-11",
-    "count": 1,
-    "score": 75.8
+    "last_notified": "2026-12-15",
+    "count": 2,
+    "score": 67.3
   },
   "microsoft/agent-framework": {
     "first_notified": "2026-12-11",
@@ -523,9 +505,9 @@
   },
   "Ray-lea/Argus": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-12",
-    "count": 1,
-    "score": 60.1
+    "last_notified": "2026-12-15",
+    "count": 2,
+    "score": 81.1
   },
   "andrewyng/openworker": {
     "first_notified": "2026-12-13",
@@ -562,5 +544,17 @@
     "last_notified": "2026-12-14",
     "count": 1,
     "score": 62.1
+  },
+  "zed-industries/gpui": {
+    "first_notified": "2026-12-15",
+    "last_notified": "2026-12-15",
+    "count": 1,
+    "score": 75.6
+  },
+  "MiniMax-AI/minimax-code": {
+    "first_notified": "2026-12-15",
+    "last_notified": "2026-12-15",
+    "count": 1,
+    "score": 68.9
   }
 }
