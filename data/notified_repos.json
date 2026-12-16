@@ -17,12 +17,6 @@
     "count": 3,
     "score": 51.8
   },
-  "cloudflare/security-audit-skill": {
-    "first_notified": "2026-10-28",
-    "last_notified": "2026-11-15",
-    "count": 5,
-    "score": 59.0
-  },
   "milind-soni/OpenMausBot": {
     "first_notified": "2026-10-30",
     "last_notified": "2026-12-03",
@@ -76,30 +70,6 @@
     "last_notified": "2026-11-30",
     "count": 5,
     "score": 54.3
-  },
-  "homeassistant-ai/ha-mcp": {
-    "first_notified": "2026-11-15",
-    "last_notified": "2026-11-15",
-    "count": 1,
-    "score": 63.6
-  },
-  "sherlock-project/sherlock": {
-    "first_notified": "2026-11-15",
-    "last_notified": "2026-11-15",
-    "count": 1,
-    "score": 60.5
-  },
-  "vercel-labs/agent-browser": {
-    "first_notified": "2026-11-15",
-    "last_notified": "2026-11-15",
-    "count": 1,
-    "score": 56.1
-  },
-  "soxoj/maigret": {
-    "first_notified": "2026-11-15",
-    "last_notified": "2026-11-15",
-    "count": 1,
-    "score": 55.4
   },
   "we-promise/sure": {
     "first_notified": "2026-11-16",
@@ -385,9 +355,9 @@
   },
   "stablyai/orca": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-12",
-    "count": 2,
-    "score": 60.5
+    "last_notified": "2026-12-16",
+    "count": 3,
+    "score": 60.3
   },
   "LootJunkieAzza/NVForever": {
     "first_notified": "2026-12-07",
@@ -463,9 +433,9 @@
   },
   "ethanplusai/sellbird": {
     "first_notified": "2026-12-10",
-    "last_notified": "2026-12-10",
-    "count": 1,
-    "score": 64.1
+    "last_notified": "2026-12-16",
+    "count": 2,
+    "score": 58.9
   },
   "twobirdsfly/Hentai-Park": {
     "first_notified": "2026-12-11",
@@ -499,9 +469,9 @@
   },
   "GeorgeXie2333/usque-app": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-12",
-    "count": 1,
-    "score": 61.1
+    "last_notified": "2026-12-16",
+    "count": 2,
+    "score": 70.2
   },
   "Ray-lea/Argus": {
     "first_notified": "2026-12-12",
@@ -556,5 +526,17 @@
     "last_notified": "2026-12-15",
     "count": 1,
     "score": 68.9
+  },
+  "hindsightai/hindsight": {
+    "first_notified": "2026-12-16",
+    "last_notified": "2026-12-16",
+    "count": 1,
+    "score": 60.5
+  },
+  "arjun988/blender-skills": {
+    "first_notified": "2026-12-16",
+    "last_notified": "2026-12-16",
+    "count": 1,
+    "score": 57.6
   }
 }
