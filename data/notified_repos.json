@@ -5,12 +5,6 @@
     "count": 6,
     "score": 61.3
   },
-  "liguobao/ds-harness-remote": {
-    "first_notified": "2026-10-24",
-    "last_notified": "2026-11-16",
-    "count": 4,
-    "score": 61.7
-  },
   "FujiwaraChoki/supoclip": {
     "first_notified": "2026-10-25",
     "last_notified": "2026-11-26",
@@ -76,18 +70,6 @@
     "last_notified": "2026-12-03",
     "count": 5,
     "score": 47.3
-  },
-  "superplanehq/superplane": {
-    "first_notified": "2026-11-16",
-    "last_notified": "2026-11-16",
-    "count": 1,
-    "score": 58.4
-  },
-  "openai/codex-security": {
-    "first_notified": "2026-11-16",
-    "last_notified": "2026-11-16",
-    "count": 1,
-    "score": 57.0
   },
   "Tencent/LoopForge": {
     "first_notified": "2026-11-17",
@@ -457,9 +439,9 @@
   },
   "BitterSecurity/Decepticon": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-12",
-    "count": 1,
-    "score": 67.6
+    "last_notified": "2026-12-17",
+    "count": 2,
+    "score": 56.5
   },
   "ArnasDon/wacrm": {
     "first_notified": "2026-12-12",
@@ -538,5 +520,29 @@
     "last_notified": "2026-12-16",
     "count": 1,
     "score": 57.6
+  },
+  "abhinavxd/libredesk": {
+    "first_notified": "2026-12-17",
+    "last_notified": "2026-12-17",
+    "count": 1,
+    "score": 67.8
+  },
+  "Zaneris/passenger": {
+    "first_notified": "2026-12-17",
+    "last_notified": "2026-12-17",
+    "count": 1,
+    "score": 61.2
+  },
+  "danieldaeschle/rusty-teams": {
+    "first_notified": "2026-12-17",
+    "last_notified": "2026-12-17",
+    "count": 1,
+    "score": 59.5
+  },
+  "forcedotcom/sf-skills": {
+    "first_notified": "2026-12-17",
+    "last_notified": "2026-12-17",
+    "count": 1,
+    "score": 55.8
   }
 }
