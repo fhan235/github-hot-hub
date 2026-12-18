@@ -1,10 +1,4 @@
 {
-  "ranxianglei/billion-context": {
-    "first_notified": "2026-10-07",
-    "last_notified": "2026-11-17",
-    "count": 6,
-    "score": 61.3
-  },
   "FujiwaraChoki/supoclip": {
     "first_notified": "2026-10-25",
     "last_notified": "2026-11-26",
@@ -16,12 +10,6 @@
     "last_notified": "2026-12-03",
     "count": 8,
     "score": 52.4
-  },
-  "vercel-labs/agent-desktop": {
-    "first_notified": "2026-11-03",
-    "last_notified": "2026-11-17",
-    "count": 4,
-    "score": 60.5
   },
   "CopilotKit/OpenBot": {
     "first_notified": "2026-11-03",
@@ -40,12 +28,6 @@
     "last_notified": "2026-12-02",
     "count": 5,
     "score": 59.8
-  },
-  "pingdotgg/t3code": {
-    "first_notified": "2026-11-05",
-    "last_notified": "2026-11-17",
-    "count": 4,
-    "score": 61.7
   },
   "crmne/zapfast": {
     "first_notified": "2026-11-08",
@@ -76,12 +58,6 @@
     "last_notified": "2026-11-21",
     "count": 2,
     "score": 57.6
-  },
-  "NVIDIA/SkillEvaluator": {
-    "first_notified": "2026-11-17",
-    "last_notified": "2026-11-17",
-    "count": 1,
-    "score": 60.9
   },
   "google-research/paper-orchestra": {
     "first_notified": "2026-11-18",
@@ -373,9 +349,9 @@
   },
   "BaaRai/ARTEX": {
     "first_notified": "2026-12-09",
-    "last_notified": "2026-12-09",
-    "count": 1,
-    "score": 70.7
+    "last_notified": "2026-12-18",
+    "count": 2,
+    "score": 64.0
   },
   "croffasia/itsaplan": {
     "first_notified": "2026-12-09",
@@ -391,9 +367,9 @@
   },
   "jesdga95/basalt": {
     "first_notified": "2026-12-10",
-    "last_notified": "2026-12-14",
-    "count": 2,
-    "score": 75.0
+    "last_notified": "2026-12-18",
+    "count": 3,
+    "score": 64.3
   },
   "Niko1221/Strata": {
     "first_notified": "2026-12-10",
@@ -421,9 +397,9 @@
   },
   "twobirdsfly/Hentai-Park": {
     "first_notified": "2026-12-11",
-    "last_notified": "2026-12-11",
-    "count": 1,
-    "score": 81.0
+    "last_notified": "2026-12-18",
+    "count": 2,
+    "score": 82.1
   },
   "flectar/mail": {
     "first_notified": "2026-12-11",
@@ -481,9 +457,9 @@
   },
   "magnitudedev/magnitude": {
     "first_notified": "2026-12-14",
-    "last_notified": "2026-12-14",
-    "count": 1,
-    "score": 77.4
+    "last_notified": "2026-12-18",
+    "count": 2,
+    "score": 66.1
   },
   "PurpleDoubleD/locally-uncensored": {
     "first_notified": "2026-12-14",
@@ -544,5 +520,11 @@
     "last_notified": "2026-12-17",
     "count": 1,
     "score": 55.8
+  },
+  "Leonxlnx/cinetic": {
+    "first_notified": "2026-12-18",
+    "last_notified": "2026-12-18",
+    "count": 1,
+    "score": 63.5
   }
 }
