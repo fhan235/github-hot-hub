@@ -65,18 +65,6 @@
     "count": 2,
     "score": 53.3
   },
-  "martin-olivier/airgorah": {
-    "first_notified": "2026-11-19",
-    "last_notified": "2026-11-19",
-    "count": 1,
-    "score": 58.3
-  },
-  "react/react": {
-    "first_notified": "2026-11-19",
-    "last_notified": "2026-11-19",
-    "count": 1,
-    "score": 54.0
-  },
   "pookjw/HermesEnabler": {
     "first_notified": "2026-11-20",
     "last_notified": "2026-11-20",
@@ -295,9 +283,9 @@
   },
   "stablyai/orca": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-16",
-    "count": 3,
-    "score": 60.3
+    "last_notified": "2026-12-20",
+    "count": 4,
+    "score": 59.9
   },
   "LootJunkieAzza/NVForever": {
     "first_notified": "2026-12-07",
@@ -409,9 +397,9 @@
   },
   "GeorgeXie2333/usque-app": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-16",
-    "count": 2,
-    "score": 70.2
+    "last_notified": "2026-12-20",
+    "count": 3,
+    "score": 64.9
   },
   "Ray-lea/Argus": {
     "first_notified": "2026-12-12",
@@ -433,9 +421,9 @@
   },
   "spin311/epic-free-games-claim": {
     "first_notified": "2026-12-13",
-    "last_notified": "2026-12-13",
-    "count": 1,
-    "score": 52.9
+    "last_notified": "2026-12-20",
+    "count": 2,
+    "score": 72.7
   },
   "magnitudedev/magnitude": {
     "first_notified": "2026-12-14",
@@ -520,5 +508,17 @@
     "last_notified": "2026-12-19",
     "count": 1,
     "score": 62.2
+  },
+  "horizon-rust/horizon": {
+    "first_notified": "2026-12-20",
+    "last_notified": "2026-12-20",
+    "count": 1,
+    "score": 61.0
+  },
+  "heygen-com/hyperframes": {
+    "first_notified": "2026-12-20",
+    "last_notified": "2026-12-20",
+    "count": 1,
+    "score": 60.3
   }
 }
