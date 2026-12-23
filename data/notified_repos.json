@@ -373,9 +373,9 @@
   },
   "BitterSecurity/Decepticon": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-19",
-    "count": 3,
-    "score": 76.9
+    "last_notified": "2026-12-23",
+    "count": 4,
+    "score": 70.7
   },
   "ArnasDon/wacrm": {
     "first_notified": "2026-12-12",
@@ -481,9 +481,9 @@
   },
   "Leonxlnx/cinetic": {
     "first_notified": "2026-12-18",
-    "last_notified": "2026-12-18",
-    "count": 1,
-    "score": 63.5
+    "last_notified": "2026-12-23",
+    "count": 2,
+    "score": 57.4
   },
   "NORMAL-EX/LetRecovery": {
     "first_notified": "2026-12-19",
@@ -544,5 +544,23 @@
     "last_notified": "2026-12-22",
     "count": 1,
     "score": 63.3
+  },
+  "anomalyco/rune": {
+    "first_notified": "2026-12-23",
+    "last_notified": "2026-12-23",
+    "count": 1,
+    "score": 69.2
+  },
+  "kingcharleslzy-ai/dsh-purge": {
+    "first_notified": "2026-12-23",
+    "last_notified": "2026-12-23",
+    "count": 1,
+    "score": 63.7
+  },
+  "t8y2/motty": {
+    "first_notified": "2026-12-23",
+    "last_notified": "2026-12-23",
+    "count": 1,
+    "score": 62.2
   }
 }
