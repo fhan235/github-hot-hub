@@ -53,12 +53,6 @@
     "count": 4,
     "score": 53.2
   },
-  "ModernRelay/omnigraph": {
-    "first_notified": "2026-11-19",
-    "last_notified": "2026-11-23",
-    "count": 2,
-    "score": 53.3
-  },
   "dream-num/univer": {
     "first_notified": "2026-11-20",
     "last_notified": "2026-11-24",
@@ -106,12 +100,6 @@
     "last_notified": "2026-12-01",
     "count": 3,
     "score": 51.3
-  },
-  "ChromeDevTools/chrome-devtools-mcp": {
-    "first_notified": "2026-11-23",
-    "last_notified": "2026-11-23",
-    "count": 1,
-    "score": 50.5
   },
   "misakano7545/workbuddy2api-panel": {
     "first_notified": "2026-11-24",
@@ -271,9 +259,9 @@
   },
   "stablyai/orca": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-20",
-    "count": 4,
-    "score": 59.9
+    "last_notified": "2026-12-24",
+    "count": 5,
+    "score": 59.7
   },
   "LootJunkieAzza/NVForever": {
     "first_notified": "2026-12-07",
@@ -481,9 +469,9 @@
   },
   "Leonxlnx/cinetic": {
     "first_notified": "2026-12-18",
-    "last_notified": "2026-12-23",
-    "count": 2,
-    "score": 57.4
+    "last_notified": "2026-12-24",
+    "count": 3,
+    "score": 83.3
   },
   "NORMAL-EX/LetRecovery": {
     "first_notified": "2026-12-19",
@@ -517,9 +505,9 @@
   },
   "HiveForensics-AI/knolo-core": {
     "first_notified": "2026-12-21",
-    "last_notified": "2026-12-21",
-    "count": 1,
-    "score": 61.1
+    "last_notified": "2026-12-24",
+    "count": 2,
+    "score": 74.1
   },
   "google/GNM": {
     "first_notified": "2026-12-21",
@@ -562,5 +550,17 @@
     "last_notified": "2026-12-23",
     "count": 1,
     "score": 62.2
+  },
+  "NVIDIA/physicsnemo": {
+    "first_notified": "2026-12-24",
+    "last_notified": "2026-12-24",
+    "count": 1,
+    "score": 62.1
+  },
+  "anomalyco/opencode": {
+    "first_notified": "2026-12-24",
+    "last_notified": "2026-12-24",
+    "count": 1,
+    "score": 59.1
   }
 }
