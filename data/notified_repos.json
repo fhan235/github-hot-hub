@@ -53,12 +53,6 @@
     "count": 4,
     "score": 53.2
   },
-  "dream-num/univer": {
-    "first_notified": "2026-11-20",
-    "last_notified": "2026-11-24",
-    "count": 2,
-    "score": 58.2
-  },
   "backnotprop/plannotator": {
     "first_notified": "2026-11-20",
     "last_notified": "2026-12-02",
@@ -241,9 +235,9 @@
   },
   "grapedjuice/ytm-rs": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-11",
-    "count": 2,
-    "score": 64.2
+    "last_notified": "2026-12-25",
+    "count": 3,
+    "score": 64.8
   },
   "RinDig/icm-architect": {
     "first_notified": "2026-12-07",
@@ -379,9 +373,9 @@
   },
   "Ray-lea/Argus": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-19",
-    "count": 3,
-    "score": 77.2
+    "last_notified": "2026-12-25",
+    "count": 4,
+    "score": 71.5
   },
   "andrewyng/openworker": {
     "first_notified": "2026-12-13",
@@ -562,5 +556,23 @@
     "last_notified": "2026-12-24",
     "count": 1,
     "score": 59.1
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "first_notified": "2026-12-25",
+    "last_notified": "2026-12-25",
+    "count": 1,
+    "score": 74.9
+  },
+  "HuskerMinion/techo5": {
+    "first_notified": "2026-12-25",
+    "last_notified": "2026-12-25",
+    "count": 1,
+    "score": 65.9
+  },
+  "lcy362/agnes-video-generator": {
+    "first_notified": "2026-12-25",
+    "last_notified": "2026-12-25",
+    "count": 1,
+    "score": 64.6
   }
 }
