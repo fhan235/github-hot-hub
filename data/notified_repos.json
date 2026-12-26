@@ -65,12 +65,6 @@
     "count": 4,
     "score": 70.5
   },
-  "ag-ui-protocol/ag-ui": {
-    "first_notified": "2026-11-21",
-    "last_notified": "2026-11-25",
-    "count": 2,
-    "score": 51.5
-  },
   "alibaba/open-code-review": {
     "first_notified": "2026-11-22",
     "last_notified": "2026-12-01",
@@ -100,12 +94,6 @@
     "last_notified": "2026-12-01",
     "count": 2,
     "score": 52.3
-  },
-  "ViceVerse-cz/Serein": {
-    "first_notified": "2026-11-25",
-    "last_notified": "2026-11-25",
-    "count": 1,
-    "score": 50.3
   },
   "n8n-io/nod": {
     "first_notified": "2026-11-26",
@@ -505,15 +493,15 @@
   },
   "google/GNM": {
     "first_notified": "2026-12-21",
-    "last_notified": "2026-12-21",
-    "count": 1,
-    "score": 60.8
+    "last_notified": "2026-12-26",
+    "count": 2,
+    "score": 83.9
   },
   "future-agi/future-agi": {
     "first_notified": "2026-12-21",
-    "last_notified": "2026-12-21",
-    "count": 1,
-    "score": 60.7
+    "last_notified": "2026-12-26",
+    "count": 2,
+    "score": 63.8
   },
   "NVIDIA/NOCA": {
     "first_notified": "2026-12-22",
@@ -572,6 +560,24 @@
   "lcy362/agnes-video-generator": {
     "first_notified": "2026-12-25",
     "last_notified": "2026-12-25",
+    "count": 1,
+    "score": 64.6
+  },
+  "Ikaleio/dubias": {
+    "first_notified": "2026-12-26",
+    "last_notified": "2026-12-26",
+    "count": 1,
+    "score": 72.7
+  },
+  "fastrepl/anarlog": {
+    "first_notified": "2026-12-26",
+    "last_notified": "2026-12-26",
+    "count": 1,
+    "score": 65.6
+  },
+  "debpalash/VoiceStudio": {
+    "first_notified": "2026-12-26",
+    "last_notified": "2026-12-26",
     "count": 1,
     "score": 64.6
   }
