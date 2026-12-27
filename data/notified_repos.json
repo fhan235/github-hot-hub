@@ -1,10 +1,4 @@
 {
-  "FujiwaraChoki/supoclip": {
-    "first_notified": "2026-10-25",
-    "last_notified": "2026-11-26",
-    "count": 3,
-    "score": 51.8
-  },
   "milind-soni/OpenMausBot": {
     "first_notified": "2026-10-30",
     "last_notified": "2026-12-03",
@@ -343,9 +337,9 @@
   },
   "BitterSecurity/Decepticon": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-23",
-    "count": 4,
-    "score": 70.7
+    "last_notified": "2026-12-27",
+    "count": 5,
+    "score": 58.9
   },
   "ArnasDon/wacrm": {
     "first_notified": "2026-12-12",
@@ -580,5 +574,29 @@
     "last_notified": "2026-12-26",
     "count": 1,
     "score": 64.6
+  },
+  "yushui2022/Moltskin-Browser": {
+    "first_notified": "2026-12-27",
+    "last_notified": "2026-12-27",
+    "count": 1,
+    "score": 66.3
+  },
+  "grapedjuice/aeri": {
+    "first_notified": "2026-12-27",
+    "last_notified": "2026-12-27",
+    "count": 1,
+    "score": 65.1
+  },
+  "NVIDIA/garak": {
+    "first_notified": "2026-12-27",
+    "last_notified": "2026-12-27",
+    "count": 1,
+    "score": 60.0
+  },
+  "Anil-matcha/open-skydive": {
+    "first_notified": "2026-12-27",
+    "last_notified": "2026-12-27",
+    "count": 1,
+    "score": 59.4
   }
 }
