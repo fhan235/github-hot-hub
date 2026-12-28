@@ -445,9 +445,9 @@
   },
   "Leonxlnx/cinetic": {
     "first_notified": "2026-12-18",
-    "last_notified": "2026-12-24",
-    "count": 3,
-    "score": 83.3
+    "last_notified": "2026-12-28",
+    "count": 4,
+    "score": 79.9
   },
   "NORMAL-EX/LetRecovery": {
     "first_notified": "2026-12-19",
@@ -481,9 +481,9 @@
   },
   "HiveForensics-AI/knolo-core": {
     "first_notified": "2026-12-21",
-    "last_notified": "2026-12-24",
-    "count": 2,
-    "score": 74.1
+    "last_notified": "2026-12-28",
+    "count": 3,
+    "score": 69.1
   },
   "google/GNM": {
     "first_notified": "2026-12-21",
@@ -598,5 +598,23 @@
     "last_notified": "2026-12-27",
     "count": 1,
     "score": 59.4
+  },
+  "openhackai/OpenHack": {
+    "first_notified": "2026-12-28",
+    "last_notified": "2026-12-28",
+    "count": 1,
+    "score": 80.7
+  },
+  "thisnick/agent-wechat": {
+    "first_notified": "2026-12-28",
+    "last_notified": "2026-12-28",
+    "count": 1,
+    "score": 74.5
+  },
+  "HeyPuter/everything": {
+    "first_notified": "2026-12-28",
+    "last_notified": "2026-12-28",
+    "count": 1,
+    "score": 61.0
   }
 }
