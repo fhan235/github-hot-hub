@@ -11,12 +11,6 @@
     "count": 3,
     "score": 48.2
   },
-  "DeanChensj/jiangshan-map": {
-    "first_notified": "2026-11-03",
-    "last_notified": "2026-11-28",
-    "count": 6,
-    "score": 49.2
-  },
   "kajisho5/ffmpeg-skill": {
     "first_notified": "2026-11-04",
     "last_notified": "2026-12-02",
@@ -100,18 +94,6 @@
     "last_notified": "2026-12-02",
     "count": 2,
     "score": 49.6
-  },
-  "NYLLON-SOFTWARE/SignuDoc": {
-    "first_notified": "2026-11-28",
-    "last_notified": "2026-11-28",
-    "count": 1,
-    "score": 50.2
-  },
-  "a2ui-project/a2ui": {
-    "first_notified": "2026-11-28",
-    "last_notified": "2026-11-28",
-    "count": 1,
-    "score": 49.0
   },
   "ZhuLinsen/daily_stock_analysis": {
     "first_notified": "2026-11-29",
@@ -355,9 +337,9 @@
   },
   "Ray-lea/Argus": {
     "first_notified": "2026-12-12",
-    "last_notified": "2026-12-25",
-    "count": 4,
-    "score": 71.5
+    "last_notified": "2026-12-29",
+    "count": 5,
+    "score": 68.0
   },
   "andrewyng/openworker": {
     "first_notified": "2026-12-13",
@@ -547,9 +529,9 @@
   },
   "HuskerMinion/techo5": {
     "first_notified": "2026-12-25",
-    "last_notified": "2026-12-25",
-    "count": 1,
-    "score": 65.9
+    "last_notified": "2026-12-29",
+    "count": 2,
+    "score": 59.7
   },
   "lcy362/agnes-video-generator": {
     "first_notified": "2026-12-25",
@@ -616,5 +598,23 @@
     "last_notified": "2026-12-28",
     "count": 1,
     "score": 61.0
+  },
+  "Gamer92000/echo-dot-assist": {
+    "first_notified": "2026-12-29",
+    "last_notified": "2026-12-29",
+    "count": 1,
+    "score": 70.7
+  },
+  "armanlife/arman-vpn-client": {
+    "first_notified": "2026-12-29",
+    "last_notified": "2026-12-29",
+    "count": 1,
+    "score": 68.6
+  },
+  "lusor-ai/lusor": {
+    "first_notified": "2026-12-29",
+    "last_notified": "2026-12-29",
+    "count": 1,
+    "score": 62.5
   }
 }
