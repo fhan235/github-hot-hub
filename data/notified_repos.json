@@ -17,18 +17,6 @@
     "count": 5,
     "score": 59.8
   },
-  "meta/astryx": {
-    "first_notified": "2026-11-11",
-    "last_notified": "2026-11-30",
-    "count": 6,
-    "score": 50.2
-  },
-  "GoogleChrome/modern-web-guidance-src": {
-    "first_notified": "2026-11-14",
-    "last_notified": "2026-11-30",
-    "count": 5,
-    "score": 54.3
-  },
   "we-promise/sure": {
     "first_notified": "2026-11-16",
     "last_notified": "2026-12-03",
@@ -100,12 +88,6 @@
     "last_notified": "2026-12-03",
     "count": 2,
     "score": 48.2
-  },
-  "addyosmani/agent-skills": {
-    "first_notified": "2026-11-30",
-    "last_notified": "2026-11-30",
-    "count": 1,
-    "score": 48.0
   },
   "coreyhaines31/marketingskills": {
     "first_notified": "2026-12-02",
@@ -211,9 +193,9 @@
   },
   "stablyai/orca": {
     "first_notified": "2026-12-07",
-    "last_notified": "2026-12-24",
-    "count": 5,
-    "score": 59.7
+    "last_notified": "2026-12-31",
+    "count": 6,
+    "score": 59.1
   },
   "LootJunkieAzza/NVForever": {
     "first_notified": "2026-12-07",
@@ -628,5 +610,29 @@
     "last_notified": "2026-12-30",
     "count": 1,
     "score": 65.7
+  },
+  "Thysrael/Horizon": {
+    "first_notified": "2026-12-31",
+    "last_notified": "2026-12-31",
+    "count": 1,
+    "score": 71.1
+  },
+  "sergebulaev/linkedin-skills": {
+    "first_notified": "2026-12-31",
+    "last_notified": "2026-12-31",
+    "count": 1,
+    "score": 64.0
+  },
+  "cursor/plugins": {
+    "first_notified": "2026-12-31",
+    "last_notified": "2026-12-31",
+    "count": 1,
+    "score": 62.2
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+    "first_notified": "2026-12-31",
+    "last_notified": "2026-12-31",
+    "count": 1,
+    "score": 61.2
   }
 }
