@@ -23,12 +23,6 @@
     "count": 5,
     "score": 47.3
   },
-  "tradermonty/claude-trading-skills": {
-    "first_notified": "2026-11-19",
-    "last_notified": "2026-12-01",
-    "count": 4,
-    "score": 53.2
-  },
   "backnotprop/plannotator": {
     "first_notified": "2026-11-20",
     "last_notified": "2026-12-02",
@@ -41,35 +35,11 @@
     "count": 4,
     "score": 70.5
   },
-  "alibaba/open-code-review": {
-    "first_notified": "2026-11-22",
-    "last_notified": "2026-12-01",
-    "count": 3,
-    "score": 49.4
-  },
   "elementalsouls/Claude-BugHunter": {
     "first_notified": "2026-11-22",
     "last_notified": "2026-12-08",
     "count": 5,
     "score": 63.0
-  },
-  "ardia-browser/ardia": {
-    "first_notified": "2026-11-23",
-    "last_notified": "2026-12-01",
-    "count": 3,
-    "score": 49.6
-  },
-  "anthropics/skills": {
-    "first_notified": "2026-11-23",
-    "last_notified": "2026-12-01",
-    "count": 3,
-    "score": 51.3
-  },
-  "misakano7545/workbuddy2api-panel": {
-    "first_notified": "2026-11-24",
-    "last_notified": "2026-12-01",
-    "count": 2,
-    "score": 52.3
   },
   "n8n-io/nod": {
     "first_notified": "2026-11-26",
@@ -259,9 +229,9 @@
   },
   "thesysdev/openui": {
     "first_notified": "2026-12-10",
-    "last_notified": "2026-12-10",
-    "count": 1,
-    "score": 66.8
+    "last_notified": "2027-01-01",
+    "count": 2,
+    "score": 66.3
   },
   "laravel/rust": {
     "first_notified": "2026-12-10",
@@ -403,9 +373,9 @@
   },
   "Leonxlnx/cinetic": {
     "first_notified": "2026-12-18",
-    "last_notified": "2026-12-28",
-    "count": 4,
-    "score": 79.9
+    "last_notified": "2027-01-01",
+    "count": 5,
+    "score": 65.6
   },
   "NORMAL-EX/LetRecovery": {
     "first_notified": "2026-12-19",
@@ -451,9 +421,9 @@
   },
   "future-agi/future-agi": {
     "first_notified": "2026-12-21",
-    "last_notified": "2026-12-26",
-    "count": 2,
-    "score": 63.8
+    "last_notified": "2027-01-01",
+    "count": 3,
+    "score": 81.1
   },
   "NVIDIA/NOCA": {
     "first_notified": "2026-12-22",
@@ -634,5 +604,17 @@
     "last_notified": "2026-12-31",
     "count": 1,
     "score": 61.2
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "first_notified": "2027-01-01",
+    "last_notified": "2027-01-01",
+    "count": 1,
+    "score": 71.1
+  },
+  "bex-co/bex": {
+    "first_notified": "2027-01-01",
+    "last_notified": "2027-01-01",
+    "count": 1,
+    "score": 65.4
   }
 }
